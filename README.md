@@ -12,4 +12,5 @@ This documentation contains resources and information about highly comparative t
 2. B.D. Fulcher, M.A. Little, N.S. Jones. [Highly comparative time-series analysis: the empirical structure of time series and their methods](https://doi.org/10.1098/rsif.2013.0048). _J. Roy. Soc. Interface_ **10**, 20130048 (2013).
 
 This manual documents _hctsa_ v3.0.0, which computes 6392 features from 927 master operations and requires Matlab R2022a or later.
-Future development is planned to happen in the Python package [_pyhctsa_](https://github.com/DynamicsAndNeuralSystems/pyhctsa).
+_hctsa_ now receives bug fixes only, and the feature library is developed in the Python package [_pyhctsa_](https://github.com/DynamicsAndNeuralSystems/pyhctsa).
+_pyhctsa_ 2.0 is an independent implementation in native Python (`pip install pyhctsa`, no Matlab needed) that computes 6406 features: 6166 from the operations of _hctsa_ and 240 new ones; see its [documentation](https://dynamicsandneuralsystems.github.io/pyhctsa/).
