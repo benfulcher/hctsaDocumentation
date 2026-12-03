@@ -2073,6 +2073,26 @@
    "evidence": "First, we used the catch22 software ( 36 ) to extract 24 features (F1 to F24)",
    "note": "catch24 used, hctsa cited alongside; full text read via Europe PMC (PMC13685975)"
   },
+  "doi:10.1136/bmjopen-2026-128986": {
+   "doi": "10.1136/bmjopen-2026-128986",
+   "openalex": "W7240034121",
+   "pmid": "43098584",
+   "title": "Delirium Electroencephalography and Phenotyping with Endpoints (DEPEND) study: protocol for a longitudinal observational cohort study of hospitalised patients",
+   "year": 2026,
+   "authors": [
+    "Virk",
+    "Dani",
+    "Hampshire",
+    "Malhotra"
+   ],
+   "venue": "BMJ Open",
+   "type": "journal",
+   "pubdate": "2026-11-01",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "Novel time-domain and non-linear features (eg, measures of signal complexity) may provide superior or complementary information, that is, yielding greater sensitivity and/or specificity for delirium.",
+   "note": "Study protocol (DEPEND delirium EEG cohort); read from Europe PMC full text (PMC13812863); hctsa cited once as background (ref 45)"
+  },
   "doi:10.1145/3735654.3735938": {
    "doi": "10.1145/3735654.3735938",
    "openalex": "W4411528122",
@@ -3191,6 +3211,22 @@
    "confidence": 0.85,
    "evidence": "hctsa in reference list only"
   },
+  "doi:10.58088/8h6c-y578": {
+   "doi": "10.58088/8h6c-y578",
+   "openalex": "W7235258144",
+   "title": "Learning longitudinal patient representations for improved subtyping",
+   "year": 2026,
+   "authors": [
+    "Mottalib"
+   ],
+   "venue": "Library, Museums and Press - UDSpace (University of Delaware)",
+   "type": "journal",
+   "pubdate": "2026-11-17",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "Fulcher et al. [56] developed a technique called HCTSA to extract features from time series to a set of over 7,700 features that each encode a different scientific analysis method.",
+   "note": "University of Delaware thesis on BMI trajectories; hctsa appears only in the related-work survey"
+  },
   "doi:10.64898/2026.02.05.26345687": {
    "doi": "10.64898/2026.02.05.26345687",
    "openalex": "W7128294785",
@@ -3255,6 +3291,25 @@
    "ours": false,
    "section": "Neuroimaging",
    "confidence": 0.9
+  },
+  "doi:10.64898/2026.11.18.767737": {
+   "doi": "10.64898/2026.11.18.767737",
+   "openalex": "W7237114875",
+   "title": "MLE EEG Toolbox: A Personal AI Laboratory Assistant for Literature-Informed and Reproducible M/EEG Research",
+   "year": 2026,
+   "authors": [
+    "Liu",
+    "Chen",
+    "Wan",
+    "Wang"
+   ],
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "type": "preprint",
+   "pubdate": "2026-11-20",
+   "first_seen": "2026-12-01",
+   "verdict": "C",
+   "evidence": "More extensive time-series characterization is supported through catch22 and, optionally, highly comparative time-series analysis (hctsa), enabling the extraction of features describing multiple statistical and dynamical properties of electrophysiological signals",
+   "note": "M/EEG toolbox that wraps hctsa as an optional module; hctsa features appear in one demonstration panel (AD/FTD/control EEG), not as the paper's main representation"
   },
   "doi:10.70517/ijhsa46467": {
    "doi": "10.70517/ijhsa46467",
@@ -3450,6 +3505,21 @@
    "verdict": "D",
    "evidence": "The comparisons therefore concern these implementations and their scaling and reduction steps, not catch22, hctsa, or the workflow of Kreienkamp et al. (2025).",
    "note": "Thesis; explicitly not using hctsa"
+  },
+  "openalex:W7237382790": {
+   "openalex": "W7237382790",
+   "title": "Neurobiologically-informed Canonical Microcircuits for Dynamic Causal Modelling",
+   "year": 2026,
+   "authors": [
+    "Stoof"
+   ],
+   "venue": "UCL Discovery (University College London)",
+   "type": "journal",
+   "pubdate": "2026-10-28",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "Alternatively, one could employ automatic searches to pre-selected recordings with similar, characteristic features, which might be more representative for a region than a power spectral density under stationarity assumption (Fulcher & Jones, 2017; Shafiei et al., 2023).",
+   "note": "UCL PhD thesis on DCM canonical microcircuits; read from the UCL Discovery PDF; hctsa cited twice as a possible future direction"
   },
   "pmid:41991947": {
    "pmid": "41991947",
