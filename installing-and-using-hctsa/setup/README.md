@@ -1,5 +1,11 @@
 # Installing and setting up
 
+{% hint style="info" %}
+**Active development has moved to [_pyhctsa_](https://github.com/DynamicsAndNeuralSystems/pyhctsa) (Python).**
+_hctsa_ now receives bug fixes only.
+If you don't need Matlab, consider _pyhctsa_ instead: install it with `pip install pyhctsa`, and see its [documentation](https://dynamicsandneuralsystems.github.io/pyhctsa/).
+{% endhint %}
+
 The _hctsa_ package is used _completely within Matlab_, allowing users to analyze time-series datasets quickly and easily, working with local `.mat` files.
 
 ## Requirements

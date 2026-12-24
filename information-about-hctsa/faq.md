@@ -52,7 +52,7 @@ Use `OutputToCSV`. This gives you `.csv` files corresponding to a given _hctsa_ 
 
 There are a few options for working without MATLAB:
 
-* Use the Python package [_pyhctsa_](https://github.com/DynamicsAndNeuralSystems/pyhctsa), where future development is planned to happen.
+* Use the Python package [_pyhctsa_](https://github.com/DynamicsAndNeuralSystems/pyhctsa), where the feature library is now developed (_hctsa_ receives bug fixes only).
 * Use an alternative (e.g., native R or native Python) feature-extraction tool, such as those listed [here](related-time-series-resources.md).
   These have far fewer features than _hctsa_ but can get you some of the way there.
 * Use a reduced feature set coded in C, which can be used efficiently from many programming languages: [_catch22_](https://github.com/DynamicsAndNeuralSystems/catch22) (22 features selected for general time-series classification) or [_catchaMouse16_](https://github.com/DynamicsAndNeuralSystems/catchaMouse16) (16 features selected for fMRI).
