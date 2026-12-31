@@ -631,6 +631,28 @@
    "page_line": 34,
    "note": "bootstrap: already on page"
   },
+  "doi:10.1016/j.neunet.2026.109982": {
+   "doi": "10.1016/j.neunet.2026.109982",
+   "openalex": "W7128294785",
+   "pmid": "43154072",
+   "title": "Uncovering neural signatures of convulsive therapy in depression using massive EEG time-series feature extraction",
+   "year": 2026,
+   "authors": [
+    "Hill",
+    "Godfrey",
+    "Lum",
+    "Zomorrodi"
+   ],
+   "venue": "Neural Networks",
+   "type": "journal",
+   "pubdate": "2026-12-03",
+   "first_seen": "2027-01-01",
+   "verdict": "A",
+   "on_page": true,
+   "section": "🧠 Neuroimaging",
+   "note": "published version of doi:10.64898/2026.02.05.26345687",
+   "evidence": "'>7,000 time-series features per PC were extracted from each patient using the highly comparative time-series analysis (hctsa) framework'; hctsa-based classifiers are the paper's main result"
+  },
   "doi:10.1016/j.sleep.2022.06.013": {
    "doi": "10.1016/j.sleep.2022.06.013",
    "title": "Beyond traditional sleep scoring: Massive feature extraction and data-driven clustering of sleep time series",
@@ -1038,6 +1060,26 @@
    "confidence": 0.98,
    "section": "Neuroimaging",
    "evidence": "'FS was implemented using more than 7000 features from the hctsa library'; 'normalized feature matrix (400 parcels x ~7000 features x 4 ...)'"
+  },
+  "doi:10.1038/s42003-026-11469-1": {
+   "doi": "10.1038/s42003-026-11469-1",
+   "openalex": "W4400721176",
+   "pmid": "43161294",
+   "title": "Neurophysiological correlates of cortical hierarchy across the lifespan",
+   "year": 2026,
+   "authors": [
+    "Fehring",
+    "Balestrieri",
+    "Focke",
+    "Dannlowski"
+   ],
+   "venue": "Communications Biology",
+   "type": "journal",
+   "pubdate": "2026-12-09",
+   "first_seen": "2027-01-01",
+   "verdict": "A",
+   "evidence": "In order to deeply phenotype the time-series, features were extracted using the highly comparative time-series analysis toolbox (hctsa, using MATLAB R2018b).",
+   "note": "Communications Biology; 5961 hctsa features on source-reconstructed resting-state MEG (Cam-CAN, n=350) related to cortical hierarchy across the lifespan, alongside spectral features. Ben Fulcher is acknowledged, not an author. Added under Neuroimaging."
   },
   "doi:10.1063/1.4979281": {
    "doi": "10.1063/1.4979281",
@@ -1760,6 +1802,23 @@
    "page_line": 129,
    "note": "bootstrap: already on page"
   },
+  "doi:10.1109/access.2026.3712607": {
+   "doi": "10.1109/access.2026.3712607",
+   "openalex": "W7168174118",
+   "title": "Area Geometry as a Design Principle for Time Series Classification",
+   "year": 2026,
+   "authors": [
+    "Abunada",
+    "Bensmail"
+   ],
+   "venue": "IEEE Access",
+   "type": "journal",
+   "pubdate": "2026-01-01",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "TSFresh and hctsa are expressive but computationally expensive and heterogeneous, Catch22 is efficient but limited in dimensionality",
+   "note": "IEEE Access; read in the browser; hctsa appears in related work only (catch22 is a baseline, from published results)"
+  },
   "doi:10.1109/access.2026.3715536": {
    "doi": "10.1109/access.2026.3715536",
    "openalex": "W7169886878",
@@ -2072,6 +2131,26 @@
    "verdict": "C",
    "evidence": "First, we used the catch22 software ( 36 ) to extract 24 features (F1 to F24)",
    "note": "catch24 used, hctsa cited alongside; full text read via Europe PMC (PMC13685975)"
+  },
+  "doi:10.1136/bmjopen-2026-128986": {
+   "doi": "10.1136/bmjopen-2026-128986",
+   "openalex": "W7240034121",
+   "pmid": "43098584",
+   "title": "Delirium Electroencephalography and Phenotyping with Endpoints (DEPEND) study: protocol for a longitudinal observational cohort study of hospitalised patients",
+   "year": 2026,
+   "authors": [
+    "Virk",
+    "Dani",
+    "Hampshire",
+    "Malhotra"
+   ],
+   "venue": "BMJ Open",
+   "type": "journal",
+   "pubdate": "2026-11-01",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "Novel time-domain and non-linear features (eg, measures of signal complexity) may provide superior or complementary information, that is, yielding greater sensitivity and/or specificity for delirium.",
+   "note": "Study protocol (DEPEND delirium EEG cohort); read from Europe PMC full text (PMC13812863); hctsa cited once as background (ref 45)"
   },
   "doi:10.1145/3735654.3735938": {
    "doi": "10.1145/3735654.3735938",
@@ -2479,6 +2558,22 @@
    "section": "🧠 Neuroimaging",
    "note": "published version of doi:10.1101/2023.09.06.556465"
   },
+  "doi:10.15488/23177": {
+   "doi": "10.15488/23177",
+   "openalex": "W7242376480",
+   "title": "Hybrid energy storage systems: A generalized quantitative analysis with a focus on system sizing",
+   "year": 2026,
+   "authors": [
+    "Günther"
+   ],
+   "venue": "Institutional Repository of Leibniz Universität Hannover (Leibniz Universität Hannover)",
+   "type": "journal",
+   "pubdate": "2026-11-23",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "The hctsa package provides the most comprehensive collection, defining over 7700 features [120].",
+   "note": "Leibniz Universität Hannover thesis (Günther); read from the repository PDF; builds its own 119-feature list from kats, tsfresh, tsfel and catch22, hctsa cited as background"
+  },
   "doi:10.21203/rs.3.rs-10531485/v1": {
    "doi": "10.21203/rs.3.rs-10531485/v1",
    "openalex": "W7172524285",
@@ -2613,6 +2708,24 @@
    "verdict": "U",
    "evidence": "no full text reachable",
    "note": "pending review"
+  },
+  "doi:10.31234/b3bu5_v2": {
+   "doi": "10.31234/b3bu5_v2",
+   "openalex": "W7249587418",
+   "title": "Do EEG Foundation Models Find Personality in Resting Brain Activity? A Preregistered Test Against Age and Sex in Two Datasets",
+   "year": 2026,
+   "authors": [
+    "Nakao",
+    "Hashimoto",
+    "Kobayashi",
+    "Zhu"
+   ],
+   "type": "preprint",
+   "pubdate": "2026-12-09",
+   "first_seen": "2027-01-01",
+   "verdict": "C",
+   "evidence": "The catch22 feature set consists of 22 time-series features selected from the highly comparative time-series analysis (hctsa) library (Lubba et al., 2019).",
+   "note": "PsyArXiv; catch22 (run via the implementation distributed with hctsa) as a handcrafted comparison for EEG foundation models"
   },
   "doi:10.32614/rj-2025-023": {
    "doi": "10.32614/rj-2025-023",
@@ -3095,6 +3208,79 @@
    "evidence": "Fulcher, B.D., Jones, N.S.: hctsa: A computational framework for automated time-series phenotyping",
    "note": "Reference-list citation only"
   },
+  "doi:10.48550/arxiv.2612.15354": {
+   "doi": "10.48550/arxiv.2612.15354",
+   "openalex": "W7250207361",
+   "pmid": "43200918",
+   "title": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
+   "year": 2026,
+   "authors": [
+    "Kessler",
+    "Skeide"
+   ],
+   "venue": "PubMed Central",
+   "type": "preprint",
+   "pubdate": "2026-12-09",
+   "first_seen": "2027-01-01",
+   "verdict": "C",
+   "evidence": "We extracted 24 features (the 22 catch22 features plus mean and standard deviation), loosely divided into several categories",
+   "note": "EEG reliability study; uses catch24 as one of several EEG feature sets, not the hctsa library"
+  },
+  "doi:10.48550/arxiv.2612.21660": {
+   "doi": "10.48550/arxiv.2612.21660",
+   "openalex": "W7252441320",
+   "title": "MTSFM: A Manufacturing Time-Series Foundation Model from Heterogeneous Industrial Data",
+   "year": 2026,
+   "authors": [
+    "Kim",
+    "Son",
+    "Lee",
+    "Ha"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "pubdate": "2026-12-14",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "Following feature-based approaches to time-series characterization [45–49], we describe each window with 10 characteristics in four aspects.",
+   "note": "arXiv; cited as background for 10 hand-picked window characteristics"
+  },
+  "doi:10.48550/arxiv.2612.24635": {
+   "doi": "10.48550/arxiv.2612.24635",
+   "openalex": "W7252578784",
+   "title": "Testable knowledge from past evaluations guides anomaly detector selection across processes",
+   "year": 2026,
+   "authors": [
+    "Wang",
+    "Xu",
+    "Yang",
+    "Pan"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "pubdate": "2026-12-15",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "Together, they characterize the data for subsequent model selection and reasoning (48).",
+   "note": "arXiv; hctsa cited once as support for meta-feature extraction (143 own meta-features)"
+  },
+  "doi:10.48550/arxiv.2612.39945": {
+   "doi": "10.48550/arxiv.2612.39945",
+   "openalex": "W7254366706",
+   "title": "Detecting Co-Occurring Causes of Non-Stationarity with Statistical and Topological Features",
+   "year": 2026,
+   "authors": [
+    "Güzel",
+    "Yozgatlıgil"
+   ],
+   "venue": "arXiv",
+   "type": "preprint",
+   "pubdate": "2026-12-23",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "TSFresh extracts several hundred statistical features (Christ et al., 2018), catch22 selects 22 features from hctsa (Lubba et al., 2019), and MiniRocket uses responses from fixed convolution kernels (Dempster et al., 2021).",
+   "note": "arXiv; hctsa cited as background for feature-based classification; catch22 is a baseline"
+  },
   "doi:10.5194/essd-17-3391-2025": {
    "doi": "10.5194/essd-17-3391-2025",
    "openalex": "W4412476960",
@@ -3156,6 +3342,73 @@
    "summary": "Distill hctsa into a reduced set of 16 features (catchaMouse16) that captures biologically informative dynamics in fMRI.",
    "note": "methods-flavored (reduced set derived from hctsa); Ben may prefer it under Methods Papers"
   },
+  "doi:10.5281/zenodo.19374617": {
+   "doi": "10.5281/zenodo.19374617",
+   "openalex": "W7147015311",
+   "title": "Intraday Decision Support for Traders: Explainable CNN-Based Directional Price Forecasting from Candlestick Chart Images",
+   "year": 2026,
+   "authors": [
+    "Kazim"
+   ],
+   "venue": "SocArXiv (OSF Preprints)",
+   "type": "preprint",
+   "pubdate": "2026-04-01",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "high-dimensional feature-extraction frameworks such as hctsa convert a single time series into a large interpretable descriptor set [15].",
+   "note": "SocArXiv/Zenodo preprint; read from the OSF PDF; related work only"
+  },
+  "doi:10.5281/zenodo.21447494": {
+   "doi": "10.5281/zenodo.21447494",
+   "openalex": "W7169807769",
+   "title": "From Machine Learning to Large Language Models: A Review of Time Series Methods and Pitfalls in Quantitative Finance",
+   "year": 2026,
+   "authors": [
+    "Chen",
+    "Cuevas",
+    "Hong",
+    "Li"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "journal",
+   "pubdate": "2026-07-19",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "In practice, these feature engineering procedures are typically conducted by automated feature libraries, such as TSFresh (Christ et al., 2018) and HCTSA (Fulcher and Jones, 2017).",
+   "note": "Review of time-series methods in quantitative finance; cited only"
+  },
+  "doi:10.5281/zenodo.24979478": {
+   "doi": "10.5281/zenodo.24979478",
+   "openalex": "W7248758211",
+   "title": "The four-way Rényi crossing against the strongest rivals",
+   "year": 2026,
+   "authors": [
+    "Plumari"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "journal",
+   "pubdate": "2026-12-08",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "catch22 condenses thousands of time-series features into 22 (Fulcher and Jones 2017; Lubba et al. 2019).",
+   "note": "Zenodo report; cited only"
+  },
+  "doi:10.5281/zenodo.25428808": {
+   "doi": "10.5281/zenodo.25428808",
+   "openalex": "W7252988098",
+   "title": "Kymora: High-Throughput Batch and Anchor-Stabilized Incremental Streaming Time-Series Feature Extraction in Rust and Python",
+   "year": 2026,
+   "authors": [
+    "Kumar"
+   ],
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "type": "journal",
+   "pubdate": "2026-12-20",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "hctsa [8] established large-scale empirical time-series phenotyping in MATLAB with over 7,700 descriptors.",
+   "note": "Zenodo software paper (Kymora, Rust feature extractor); related work only"
+  },
   "doi:10.5282/edoc.37395": {
    "doi": "10.5282/edoc.37395",
    "openalex": "W7203711868",
@@ -3191,6 +3444,22 @@
    "confidence": 0.85,
    "evidence": "hctsa in reference list only"
   },
+  "doi:10.58088/8h6c-y578": {
+   "doi": "10.58088/8h6c-y578",
+   "openalex": "W7235258144",
+   "title": "Learning longitudinal patient representations for improved subtyping",
+   "year": 2026,
+   "authors": [
+    "Mottalib"
+   ],
+   "venue": "Library, Museums and Press - UDSpace (University of Delaware)",
+   "type": "journal",
+   "pubdate": "2026-11-17",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "Fulcher et al. [56] developed a technique called HCTSA to extract features from time series to a set of over 7,700 features that each encode a different scientific analysis method.",
+   "note": "University of Delaware thesis on BMI trajectories; hctsa appears only in the related-work survey"
+  },
   "doi:10.64898/2026.02.05.26345687": {
    "doi": "10.64898/2026.02.05.26345687",
    "openalex": "W7128294785",
@@ -3210,7 +3479,8 @@
    "confidence": 0.98,
    "section": "Neuroimaging",
    "evidence": "'>7,000 time-series features per PC were extracted from each patient using the highly comparative time-series analysis (hctsa) framework'; hctsa-based classifiers are the paper's main result",
-   "summary": "Uncover EEG signatures of electroconvulsive and magnetic seizure therapy in treatment-resistant depression."
+   "summary": "Uncover EEG signatures of electroconvulsive and magnetic seizure therapy in treatment-resistant depression.",
+   "published_as": "10.1016/j.neunet.2026.109982"
   },
   "doi:10.64898/2026.08.04.742623": {
    "doi": "10.64898/2026.08.04.742623",
@@ -3255,6 +3525,61 @@
    "ours": false,
    "section": "Neuroimaging",
    "confidence": 0.9
+  },
+  "doi:10.64898/2026.11.18.767737": {
+   "doi": "10.64898/2026.11.18.767737",
+   "openalex": "W7237114875",
+   "title": "MLE EEG Toolbox: A Personal AI Laboratory Assistant for Literature-Informed and Reproducible M/EEG Research",
+   "year": 2026,
+   "authors": [
+    "Liu",
+    "Chen",
+    "Wan",
+    "Wang"
+   ],
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "type": "preprint",
+   "pubdate": "2026-11-20",
+   "first_seen": "2026-12-01",
+   "verdict": "C",
+   "evidence": "More extensive time-series characterization is supported through catch22 and, optionally, highly comparative time-series analysis (hctsa), enabling the extraction of features describing multiple statistical and dynamical properties of electrophysiological signals",
+   "note": "M/EEG toolbox that wraps hctsa as an optional module; hctsa features appear in one demonstration panel (AD/FTD/control EEG), not as the paper's main representation"
+  },
+  "doi:10.64898/2026.12.08.26369910": {
+   "doi": "10.64898/2026.12.08.26369910",
+   "openalex": "W7250405050",
+   "title": "Normative Multi-Featural Profiling of Time Series in Focal Epilepsy",
+   "year": 2026,
+   "authors": [
+    "Karimi-Rouzbahani",
+    "McGonigal"
+   ],
+   "venue": "medRxiv",
+   "type": "preprint",
+   "pubdate": "2026-12-10",
+   "first_seen": "2027-01-01",
+   "verdict": "A",
+   "evidence": "Using Highly Comparative Time-Series Analysis (HCTSA), over 6,000 computational features were extracted per channel and benchmarked against the MNI normative iEEG atlas to compute region-specific normative Z-scores.",
+   "note": "medRxiv preprint; hctsa features of interictal iEEG, normed against the MNI atlas, to localise the seizure onset zone and predict surgical outcome. Added under Neuroimaging."
+  },
+  "doi:10.64898/2026.12.12.773484": {
+   "doi": "10.64898/2026.12.12.773484",
+   "openalex": "W7252444065",
+   "title": "RISE: fine-grained mapping of regional functional identity in individual human brains",
+   "year": 2026,
+   "authors": [
+    "Zhang",
+    "Peng",
+    "Huang",
+    "Tian"
+   ],
+   "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+   "type": "preprint",
+   "pubdate": "2026-12-15",
+   "first_seen": "2027-01-01",
+   "verdict": "C",
+   "evidence": "The dynamic features included 49 measures selected from thousands of Highly Comparative Time-Series Analysis (hctsa) candidates for computational efficiency, consistency across participants and datasets, and reduced redundancy (Methods).",
+   "note": "bioRxiv; 49 hctsa-derived features are one block of a 378-dimensional regional fMRI profile (with FC, gradients, ALFF/ReHo); partial use"
   },
   "doi:10.70517/ijhsa46467": {
    "doi": "10.70517/ijhsa46467",
@@ -3404,6 +3729,37 @@
    "evidence": "no full text reachable",
    "note": "pending review"
   },
+  "doi:10.82308/56218": {
+   "doi": "10.82308/56218",
+   "openalex": "W7242121891",
+   "title": "Structure, dynamics, and computation in the human connectome",
+   "year": 2026,
+   "authors": [
+    "Milisav"
+   ],
+   "venue": "eScholarship@McGill (McGill)",
+   "type": "journal",
+   "pubdate": "2026-01-01",
+   "first_seen": "2027-01-01",
+   "verdict": "C",
+   "evidence": "temporal profile similarity (a measure of dynamic similarity reconstructed from fMRI time series features (Fulcher and Jones, 2017; Shafiei et al., 2020))",
+   "note": "McGill PhD thesis (Milisav); uses a precomputed hctsa-based temporal-profile-similarity network as one of several connectivity modes"
+  },
+  "openalex:W7111785526": {
+   "openalex": "W7111785526",
+   "title": "Van het ongrijpbare naar het meetbare: Machine learning voor het modelleren van prestatiebepalende factoren in de sport",
+   "year": 2025,
+   "authors": [
+    "Robberechts"
+   ],
+   "venue": "Lirias",
+   "type": "journal",
+   "pubdate": "2025-12-04",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "this has spurred the development of approaches that automate the feature construction process by computing a set of predefined features and possibly selecting a subset of the most relevant ones for the prediction task at hand [55, 78, 114].",
+   "note": "KU Leuven PhD thesis (Robberechts); cited once as background"
+  },
   "openalex:W7125356972": {
    "openalex": "W7125356972",
    "title": "Evaluating feature extraction on wearable sensor data for outdoor sports activity recognition",
@@ -3450,6 +3806,51 @@
    "verdict": "D",
    "evidence": "The comparisons therefore concern these implementations and their scaling and reduction steps, not catch22, hctsa, or the workflow of Kreienkamp et al. (2025).",
    "note": "Thesis; explicitly not using hctsa"
+  },
+  "openalex:W7237382790": {
+   "openalex": "W7237382790",
+   "title": "Neurobiologically-informed Canonical Microcircuits for Dynamic Causal Modelling",
+   "year": 2026,
+   "authors": [
+    "Stoof"
+   ],
+   "venue": "UCL Discovery (University College London)",
+   "type": "journal",
+   "pubdate": "2026-10-28",
+   "first_seen": "2026-12-01",
+   "verdict": "D",
+   "evidence": "Alternatively, one could employ automatic searches to pre-selected recordings with similar, characteristic features, which might be more representative for a region than a power spectral density under stationarity assumption (Fulcher & Jones, 2017; Shafiei et al., 2023).",
+   "note": "UCL PhD thesis on DCM canonical microcircuits; read from the UCL Discovery PDF; hctsa cited twice as a possible future direction"
+  },
+  "openalex:W7254821875": {
+   "openalex": "W7254821875",
+   "title": "Domain-invariant core for short-sequence analysis and state prediction",
+   "year": 2026,
+   "authors": [
+    "Popereshnyak"
+   ],
+   "venue": "PROBLEMS IN PROGRAMMING",
+   "type": "journal",
+   "pubdate": "2026-01-01",
+   "first_seen": "2027-01-01",
+   "verdict": "D",
+   "evidence": "tsfresh [1], hctsa [2] і JTSA [3]",
+   "note": "Ukrainian-language paper comparing its architecture with tsfresh, hctsa and JTSA in a table; no hctsa features computed"
+  },
+  "openalex:W7254938160": {
+   "openalex": "W7254938160",
+   "title": "Practical choices in feature extraction and small machine learning models for low-power IoT sensor time series",
+   "year": 2026,
+   "authors": [
+    "Aly"
+   ],
+   "venue": "University of Oulu Repository (University of Oulu)",
+   "type": "journal",
+   "pubdate": "2026-08-14",
+   "first_seen": "2027-01-01",
+   "verdict": "U",
+   "evidence": "",
+   "note": "University of Oulu thesis (Aly); repository shows a bot check to both scripted download and the browser"
   },
   "pmid:41991947": {
    "pmid": "41991947",

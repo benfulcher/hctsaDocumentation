@@ -87,10 +87,14 @@ _Here are some highlights:_
 
 _In addition to:_
 
+* Localize the seizure onset zone and predict surgical outcome in focal epilepsy from normative profiles of interictal intracranial EEG.
+  * [📙 <mark style="color:orange;">Karimi-Rouzbahani and McGonigal,</mark> _<mark style="color:orange;">medRxiv</mark>_ <mark style="color:orange;">(2026).</mark>](https://doi.org/10.64898/2026.12.08.26369910)
+* Characterize how resting-state MEG dynamics vary along the cortical hierarchy across the adult lifespan.
+  * [📗 <mark style="color:green;">Fehring et al.,</mark> _<mark style="color:green;">Communications Biology</mark>_ <mark style="color:green;">(2026).</mark>](https://doi.org/10.1038/s42003-026-11469-1)
 * Characterize EEG signatures of sleep deprivation in humans and mice.
   * [📙 <mark style="color:orange;">Kroker et al.,</mark> _<mark style="color:orange;">bioRxiv</mark>_ <mark style="color:orange;">(2026).</mark>](https://doi.org/10.64898/2026.09.08.750125)
 * Uncover EEG signatures of electroconvulsive and magnetic seizure therapy in treatment-resistant depression.
-  * [📙 <mark style="color:orange;">Hill et al.,</mark> _<mark style="color:orange;">medRxiv</mark>_ <mark style="color:orange;">(2026).</mark>](https://doi.org/10.64898/2026.02.05.26345687)
+  * [📗 <mark style="color:green;">Hill et al.,</mark> _<mark style="color:green;">Neural Networks</mark>_ <mark style="color:green;">(2026).</mark>](https://doi.org/10.1016/j.neunet.2026.109982)
 * Predict autism spectrum disorder from resting-state EEG, and identify the most discriminative channels and features.
   * [📗 <mark style="color:green;">Hafeez et al.,</mark> _<mark style="color:green;">Sensors</mark>_ <mark style="color:green;">(2026).</mark>](https://doi.org/10.3390/s26061862)
 * Predict depth of anesthesia from heart-rate dynamics.
